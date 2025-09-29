@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>اختبار سريع</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="sub-hero">
+    <h1>📝 اختبار السلامة والإسعافات</h1>
+    <nav class="topnav">
+      <a href="index.html">الرئيسية</a>
+      <a href="scenarios.html">ماذا أفعل لو؟</a>
+      <a href="first_aid.html">الإسعافات الأولية</a>
+      <a href="bag.html">حقيبة الإسعافات</a>
+      <a href="quiz.html">اختبار</a>
+    </nav>
+  </header>
+  <main class="container card">
+    <div class="q">
+      <p>1) ماذا تفعل إذا رأيت دخاناً في المدرسة؟</p>
+      <button onclick="checkAnswer(this,true)">أخرج بهدوء من أقرب مخرج </button>
+      <button onclick="checkAnswer(this,false)">أركض في كل الاتجاهات </button>
+      <button onclick="checkAnswer(this,false)">أختبئ في الفصل </button>
+    </div>
+
+    <div class="q">
+      <p>2) في الحروق البسيطة، أول خطوة؟</p>
+      <button onclick="checkAnswer(this,true)">تبريد المكان بالماء البارد </button>
+      <button onclick="checkAnswer(this,false)">وضع معجون أسنان </button>
+      <button onclick="checkAnswer(this,false)">تجاهل الحرق </button>
+    </div>
+
+    <div class="q">
+      <p>3) في حالة الإغماء، ماذا تفعل؟</p>
+      <button onclick="checkAnswer(this,true)">ارفع الساقين قليلاً واطلب المساعدة </button>
+      <button onclick="checkAnswer(this,false)">أعطِ ماء فوراً </button>
+      <button onclick="checkAnswer(this,false)">اتركه وحده </button>
+    </div>
+
+    <p id="score">النتيجة: 0 / 3</p>
+  </main>
+
+  <footer class="foot">
+    <a class="back" href="index.html">⬅ العودة</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

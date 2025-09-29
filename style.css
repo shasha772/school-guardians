@@ -1,0 +1,76 @@
+*{box-sizing:border-box}
+:root{
+  --bg:#fdfcfe;
+  --card:#ffffff;
+  --ink:#262833;
+  --soft:#7c8cff;
+  --soft2:#b4f1c9;
+  --accent:#ffce6a;
+  --brand:#5e60ce;
+}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-family:'Tahoma',sans-serif}
+.hero{
+  background: linear-gradient(135deg, #b4f1c9, #7c8cff);
+  color:#fff; text-align:center; padding:36px 16px; border-bottom:6px solid #fff3;
+}
+
+    /* إضافة تنسيق بسيط للوغو */
+    .logo {
+      width: 60px;   /* حجم اللوغو */
+      height: auto;
+      margin: 0 10px;
+      vertical-align: middle;
+    }
+    .hero h1 {
+      display: inline-block;
+      vertical-align: middle;
+      margin: 0;
+    }
+
+.sub-hero{background: linear-gradient(135deg, #ffce6a, #7c8cff); color:#fff; text-align:center; padding:28px 16px}
+.hero h1, .sub-hero h1{margin:0 0 6px 0; font-size:32px}
+.tagline{margin-top:6px; font-size:18px}
+.topnav{margin-top:12px}
+.topnav a{
+  display:inline-block; margin:4px; padding:10px 14px; color:#fff; text-decoration:none;
+  background:#00000022; border:2px solid #ffffff77; border-radius:14px;
+}
+.topnav a:hover{background:#00000033}
+
+.container{max-width:1000px; margin:20px auto; padding:0 14px}
+.card{
+  background:var(--card); border-radius:20px; padding:18px; margin:12px 0;
+  box-shadow:0 10px 30px rgba(0,0,0,0.06);
+}
+.intro p{line-height:1.9}
+
+.grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:14px; margin-top:10px}
+.tile{
+  display:block; text-align:center; padding:26px 16px; border-radius:18px; text-decoration:none; color:#fff;
+  font-weight:bold; font-size:18px; transition:transform .08s ease, filter .2s ease;
+}
+.tile:hover{transform:translateY(-2px); filter:brightness(1.02)}
+.tile.fire{background:linear-gradient(135deg,#ff9966,#ff5e62)}
+.tile.aid{background:linear-gradient(135deg,#36d1dc,#5b86e5)}
+.tile.bag{background:linear-gradient(135deg,#f6d365,#fda085)}
+.tile.quiz{background:linear-gradient(135deg,#84fab0,#8fd3f4)}
+
+.steps{line-height:2; padding-inline-start:20px}
+.note{font-size:13px; color:#555}
+
+.bag-list{margin-top:6px}
+.bag-item{
+  background:#fff; border:2px dashed #e8e8f8; border-radius:18px; padding:14px;
+  display:flex; align-items:center; gap:12px;
+}
+.bag-item .emoji{font-size:30px; width:44px; height:44px; display:grid; place-items:center; background:#f7f7ff; border-radius:12px}
+
+.q button{
+  display:block; width:100%; text-align:start; padding:12px; margin:6px 0; border:0; border-radius:14px;
+  background:#eef2ff; cursor:pointer; font-size:16px;
+}
+.q button.correct{background:#b9fbc0}
+.q button.incorrect{background:#ffd6d6}
+
+.back{color:var(--brand); text-decoration:none}
+.foot{padding:16px; text-align:center; color:#666}
